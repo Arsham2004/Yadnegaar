@@ -46,7 +46,7 @@ private val Ink = Color(0xFFEAF2F8)
 private data class Attachment(val name: String, val path: String)
 private data class Note(val id: String, val title: String, val description: String, val attachments: List<Attachment>)
 
-class MainActivity : ComponentActivity() {
+class MainActivity : androidx.fragment.app.FragmentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent { CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) { YadnegaarApp(this) } }
